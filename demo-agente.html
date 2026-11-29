@@ -12,6 +12,7 @@
 <meta property="og:title" content="Demo Agente Inteligente — Zyntha Digital">
 <meta property="og:description" content="Prueba en vivo nuestro agente de cálculo y atención automatizada para WhatsApp o Web.">
 <meta property="og:image" content="https://zynthadigital.github.io/banner_social_zyntha.jpg">
+<link rel="manifest" href="/manifest.json">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230E7B5F'/><text x='50' y='72' font-size='56' font-family='Arial' font-weight='bold' fill='%23fff' text-anchor='middle'>Z</text></svg>">
 <style>
   :root {
@@ -405,5 +406,6 @@
   }
 </script>
 
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}</script>
 </body>
 </html>
